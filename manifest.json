@@ -1,0 +1,13 @@
+{
+  "name": "My Little Days",
+  "short_name": "Little Days",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8f1",
+  "theme_color": "#fff8f1",
+  "icons": [
+    { "src": "app-icon.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "app-icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
